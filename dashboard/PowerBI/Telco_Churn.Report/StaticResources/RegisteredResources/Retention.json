@@ -1,0 +1,12 @@
+{
+  "name": "Telco Retention",
+  "dataColors": [
+    "#087C72",
+    "#B75536",
+    "#45717C",
+    "#A9C4B8"
+  ],
+  "background": "#F3F5F2",
+  "foreground": "#163539",
+  "tableAccent": "#087C72"
+}

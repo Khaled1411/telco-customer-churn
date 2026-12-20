@@ -1,0 +1,10 @@
+{
+  "winner": "Gradient Boosting",
+  "train_customers": 5634,
+  "test_customers": 1409,
+  "threshold": 0.5,
+  "true_negative": 938,
+  "false_positive": 97,
+  "false_negative": 181,
+  "true_positive": 193
+}

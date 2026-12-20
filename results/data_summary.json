@@ -1,0 +1,22 @@
+{
+  "rows": 7043,
+  "source_columns": 21,
+  "blank_total_charges": 11,
+  "zero_tenure_with_blank_total": 11,
+  "duplicate_rows": 0,
+  "duplicate_customer_ids": 0,
+  "churned": 1869,
+  "retained": 5174,
+  "churn_rate": 0.2653698707936959,
+  "mean_monthly_charges": 64.76169246059918,
+  "mean_tenure": 32.37114865824223,
+  "churned_monthly_charges": 139130.85,
+  "monthly_by_outcome": {
+    "No": 61.27,
+    "Yes": 74.44
+  },
+  "median_tenure_by_outcome": {
+    "No": 38.0,
+    "Yes": 10.0
+  }
+}

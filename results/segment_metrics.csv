@@ -1,0 +1,15 @@
+segment,customers,churned,rate,dimension
+Month-to-month,3875,1655,0.4270967741935484,Contract
+One year,1473,166,0.11269517990495587,Contract
+Two year,1695,48,0.02831858407079646,Contract
+00–12 months,2186,1037,0.47438243366880145,TenureBand
+13–24 months,1024,294,0.287109375,TenureBand
+25–48 months,1594,325,0.2038895859473024,TenureBand
+49+ months,2239,213,0.09513175524787852,TenureBand
+Fiber optic,3096,1297,0.4189276485788114,InternetService
+DSL,2421,459,0.1895910780669145,InternetService
+No,1526,113,0.07404980340760157,InternetService
+Electronic check,2365,1071,0.4528541226215645,PaymentMethod
+Mailed check,1612,308,0.19106699751861042,PaymentMethod
+Bank transfer (automatic),1544,258,0.16709844559585493,PaymentMethod
+Credit card (automatic),1522,232,0.15243101182654403,PaymentMethod
